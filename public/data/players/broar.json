@@ -3,7 +3,7 @@
   "player": "Broar",
   "timezone": "America/Argentina/Buenos_Aires",
   "sourceUrl": "https://rpg-de2.mo.ee/playerskills?n=Broar",
-  "updatedAt": "2026-12-04T20:48:24.974Z",
+  "updatedAt": "2026-12-05T07:42:51.921Z",
   "snapshots": [
     {
       "capturedAt": "2026-11-16T00:01:32Z",
@@ -4227,6 +4227,124 @@
           "board": "mining",
           "score": 78,
           "position": 5822,
+          "lastScore": 78,
+          "lastPosition": 5817
+        },
+        {
+          "board": "archery",
+          "score": 39,
+          "position": 5233,
+          "lastScore": 39,
+          "lastPosition": 5232
+        },
+        {
+          "board": "skill_quest",
+          "score": 106,
+          "position": 8377,
+          "lastScore": 106,
+          "lastPosition": 8371
+        },
+        {
+          "board": "kill_quest",
+          "score": 1285,
+          "position": 310,
+          "lastScore": 1277,
+          "lastPosition": 310
+        }
+      ]
+    },
+    {
+      "capturedAt": "2026-12-05T07:42:51.921Z",
+      "date": "2026-12-05",
+      "boards": [
+        {
+          "board": "total",
+          "score": 918,
+          "position": 6068,
+          "lastScore": 917,
+          "lastPosition": 6076
+        },
+        {
+          "board": "total_xp",
+          "score": 426,
+          "position": 2790,
+          "lastScore": 424,
+          "lastPosition": 2790
+        },
+        {
+          "board": "accuracy",
+          "score": 92,
+          "position": 2761,
+          "lastScore": 92,
+          "lastPosition": 2759
+        },
+        {
+          "board": "strength",
+          "score": 90,
+          "position": 2960,
+          "lastScore": 90,
+          "lastPosition": 2957
+        },
+        {
+          "board": "defense",
+          "score": 96,
+          "position": 2443,
+          "lastScore": 95,
+          "lastPosition": 2556
+        },
+        {
+          "board": "health",
+          "score": 97,
+          "position": 2918,
+          "lastScore": 97,
+          "lastPosition": 2916
+        },
+        {
+          "board": "magic",
+          "score": 90,
+          "position": 2552,
+          "lastScore": 90,
+          "lastPosition": 2550
+        },
+        {
+          "board": "woodcutting",
+          "score": 37,
+          "position": 20514,
+          "lastScore": 37,
+          "lastPosition": 20506
+        },
+        {
+          "board": "fishing",
+          "score": 86,
+          "position": 2606,
+          "lastScore": 86,
+          "lastPosition": 2602
+        },
+        {
+          "board": "cooking",
+          "score": 74,
+          "position": 4479,
+          "lastScore": 74,
+          "lastPosition": 4479
+        },
+        {
+          "board": "jewelry",
+          "score": 56,
+          "position": 5039,
+          "lastScore": 56,
+          "lastPosition": 5035
+        },
+        {
+          "board": "forging",
+          "score": 63,
+          "position": 4375,
+          "lastScore": 63,
+          "lastPosition": 4370
+        },
+        {
+          "board": "mining",
+          "score": 78,
+          "position": 5823,
           "lastScore": 78,
           "lastPosition": 5817
         },
