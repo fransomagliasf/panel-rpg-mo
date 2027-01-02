@@ -3,7 +3,7 @@
   "player": "Broar",
   "timezone": "America/Argentina/Buenos_Aires",
   "sourceUrl": "https://rpg-de2.mo.ee/playerskills?n=Broar",
-  "updatedAt": "2027-01-02T06:06:32.988Z",
+  "updatedAt": "2027-01-02T13:40:06.760Z",
   "snapshots": [
     {
       "capturedAt": "2026-11-16T00:01:32Z",
@@ -12003,6 +12003,131 @@
           "board": "scavenger_hunt",
           "score": 1,
           "position": 735,
+          "lastScore": 1,
+          "lastPosition": 727
+        }
+      ]
+    },
+    {
+      "capturedAt": "2027-01-02T13:40:06.760Z",
+      "date": "2027-01-02",
+      "boards": [
+        {
+          "board": "total",
+          "score": 927,
+          "position": 5952,
+          "lastScore": 927,
+          "lastPosition": 5951
+        },
+        {
+          "board": "total_xp",
+          "score": 495,
+          "position": 2633,
+          "lastScore": 494,
+          "lastPosition": 2634
+        },
+        {
+          "board": "accuracy",
+          "score": 92,
+          "position": 2772,
+          "lastScore": 92,
+          "lastPosition": 2769
+        },
+        {
+          "board": "strength",
+          "score": 91,
+          "position": 2785,
+          "lastScore": 91,
+          "lastPosition": 2782
+        },
+        {
+          "board": "defense",
+          "score": 99,
+          "position": 2328,
+          "lastScore": 99,
+          "lastPosition": 2328
+        },
+        {
+          "board": "health",
+          "score": 98,
+          "position": 2811,
+          "lastScore": 98,
+          "lastPosition": 2811
+        },
+        {
+          "board": "magic",
+          "score": 92,
+          "position": 2309,
+          "lastScore": 92,
+          "lastPosition": 2307
+        },
+        {
+          "board": "woodcutting",
+          "score": 37,
+          "position": 20583,
+          "lastScore": 37,
+          "lastPosition": 20582
+        },
+        {
+          "board": "fishing",
+          "score": 87,
+          "position": 2460,
+          "lastScore": 87,
+          "lastPosition": 2453
+        },
+        {
+          "board": "cooking",
+          "score": 74,
+          "position": 4503,
+          "lastScore": 74,
+          "lastPosition": 4503
+        },
+        {
+          "board": "jewelry",
+          "score": 56,
+          "position": 5057,
+          "lastScore": 56,
+          "lastPosition": 5057
+        },
+        {
+          "board": "forging",
+          "score": 64,
+          "position": 4153,
+          "lastScore": 64,
+          "lastPosition": 4153
+        },
+        {
+          "board": "mining",
+          "score": 78,
+          "position": 5850,
+          "lastScore": 78,
+          "lastPosition": 5847
+        },
+        {
+          "board": "archery",
+          "score": 39,
+          "position": 5259,
+          "lastScore": 39,
+          "lastPosition": 5258
+        },
+        {
+          "board": "skill_quest",
+          "score": 106,
+          "position": 8408,
+          "lastScore": 106,
+          "lastPosition": 8407
+        },
+        {
+          "board": "kill_quest",
+          "score": 1509,
+          "position": 271,
+          "lastScore": 1497,
+          "lastPosition": 273
+        },
+        {
+          "board": "scavenger_hunt",
+          "score": 1,
+          "position": 737,
           "lastScore": 1,
           "lastPosition": 727
         }
